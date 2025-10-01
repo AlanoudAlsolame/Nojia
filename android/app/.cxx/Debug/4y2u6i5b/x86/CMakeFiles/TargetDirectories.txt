@@ -1,0 +1,2 @@
+C:/project/NOJIA1/ttee/Nojia/android/app/.cxx/Debug/4y2u6i5b/x86/CMakeFiles/edit_cache.dir
+C:/project/NOJIA1/ttee/Nojia/android/app/.cxx/Debug/4y2u6i5b/x86/CMakeFiles/rebuild_cache.dir
